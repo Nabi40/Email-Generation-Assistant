@@ -28,4 +28,27 @@ The model is instructed to behave as a professional business email assistant. A 
 git clone your-repo-link
 cd email-generation-assistant
 python -m venv venv
-source venv/bin/activate# Email-Generation-Assistant
+source venv/bin/activate
+pip install -r requirements.txt
+uvicorn app.main:app --reload
+```
+
+## API Example
+body:
+```
+{
+  "intent": "Follow up after meeting",
+  "key_facts": [
+    "Meeting was held yesterday",
+    "Discussed website redesign",
+    "Proposal will be sent by Friday"
+  ],
+  "tone": "formal"
+}
+
+```
+
+
+
+
+
