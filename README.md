@@ -35,6 +35,7 @@ uvicorn app.main:app --reload
 
 ## API Example
 POST /generate-email
+
 body: 
 ```
 {
