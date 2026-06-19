@@ -34,7 +34,8 @@ uvicorn app.main:app --reload
 ```
 
 ## API Example
-body:
+POST /generate-email
+body: 
 ```
 {
   "intent": "Follow up after meeting",
